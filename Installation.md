@@ -1,0 +1,1 @@
+Clone the repository in Eclipse or Android Studio and (as of 2.0.1) add [ActionBarSherlock](https://github.com/JakeWharton/ActionBarSherlock) as a dependency.
