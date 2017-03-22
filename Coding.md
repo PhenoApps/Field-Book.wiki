@@ -1,0 +1,26 @@
+
+Field-Book is made with [Android Studio](https://developer.android.com/studio/index.html).  In order for you to make Field-Book using Android Studio there are three things to do: one thing can be done before cloning Field-Book while two must be done after cloning.
+
+# Before Cloning: Install SDK Components
+If Android Studio doesn't already have the required SDK components then they must be installed.  The required SDK components are
+
+- SDK Platforms
+    - Android 5.1 (Lollipop)
+        - Android SDK Platform 22
+        - a system image if you're going to use an AVD
+- SDK Tools
+    - Android SDK Build-Tools
+        - 22.0.1
+
+# After Cloning
+## `sdk.dir`
+Create a text file called `local.properties` and put it in the Field-Book Android project's root directory.  (There already is an entry for this file in Field-Book's `.gitignore` file.)  Inside `local.properties` add a line similar to this one:
+
+> sdk.dir = /Users/peterrosario/Library/Android/sdk/
+
+This line works for me because my username is `peterrosario` and I am using macOS.  You will likely need a different line since your username is probably not the same as mine and you may not be using macOS.
+
+## dropboxChooserSDK
+[Dropbox Chooser](https://www.dropbox.com/developers/chooser#android)
+
+More details coming!
