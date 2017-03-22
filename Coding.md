@@ -14,7 +14,7 @@ If Android Studio doesn't already have the required SDK components then they mus
 
 # After Cloning
 ## `sdk.dir`
-Create a text file called `local.properties` and put it in the Field-Book Android project's root directory.  Inside `local.properties` add a line similar to this one:
+If Android Studio doesn't do it for you then create a text file called `local.properties` and put it in the Field-Book Android project's root directory.  Inside `local.properties` add a line similar to this one:
 
 > sdk.dir = /Users/peterrosario/Library/Android/sdk/
 
