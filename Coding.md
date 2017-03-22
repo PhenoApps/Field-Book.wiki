@@ -7,20 +7,32 @@ If Android Studio doesn't already have the required SDK components then they mus
 - SDK Platforms
     - Android 5.1 (Lollipop)
         - Android SDK Platform 22
-        - a system image if you're going to use an AVD
+        - (a system image if you're going to use an AVD)
 - SDK Tools
     - Android SDK Build-Tools
         - 22.0.1
 
 # After Cloning
 ## `sdk.dir`
-Create a text file called `local.properties` and put it in the Field-Book Android project's root directory.  (There already is an entry for this file in Field-Book's `.gitignore` file.)  Inside `local.properties` add a line similar to this one:
+Create a text file called `local.properties` and put it in the Field-Book Android project's root directory.  Inside `local.properties` add a line similar to this one:
 
 > sdk.dir = /Users/peterrosario/Library/Android/sdk/
 
 This line works for me because my username is `peterrosario` and I am using macOS.  You will likely need a different line since your username is probably not the same as mine and you may not be using macOS.
 
-## dropboxChooserSDK
-[Dropbox Chooser](https://www.dropbox.com/developers/chooser#android)
+There is an entry for this file in Field-Book's `.gitignore` file.
 
-More details coming!
+## `ApiKeys`
+Create a text file called `ApiKeys.java` and put it in the Field-Book Android project's `app/src/main/java/com/fieldbook/tracker/` directory.  Inside `ApiKeys.java` add code similar to this code:
+```
+package com.fieldbook.tracker;
+
+public class ApiKeys {
+    public final static String DROPBOX_APP_KEY = "yourValueHere";
+    public final static String DROPBOX_APP_SECRET = "yourValueHere";
+}
+```
+
+This code, of course, will not work because the value assigned to `DROPBOX_APP_KEY` and `DROPBOX_APP_SECRET` is bogus.  You may want to get real value(s).  If so, the [Dropbox Chooser](https://www.dropbox.com/developers/chooser#android) page may be useful to you.
+
+There is an entry for this file in Field-Book's `.gitignore` file.
