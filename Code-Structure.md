@@ -1,3 +1,7 @@
+## Repository Structure
+
+Field Book follows a trunk-based development approach.
+
 ## GitHub Workflows
 
 The workflows in this directory are used to automate the building and releasing of Field Book apks. They are automatically triggered on pull requests to the main branch (do-pr-prerelease), pushes to the main branch (do-github-release), and branch deletion (do-artifacts-cleanup).
