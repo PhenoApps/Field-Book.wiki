@@ -14,4 +14,4 @@ The workflows in this directory are used to automate the building and releasing 
 
 ## Documentation
 
-The reStructuredText (.rst) files and images in this directory on the `docs` branch are used to assemble the user documentation. Anytime they are updated, a new Read the Docs build is generated and published to [docs.fieldbook.phenoapps.org](https://docs.fieldbook.phenoapps.org/en/docs/)
+The reStructuredText (.rst) files and images in this directory on the `docs` branch are used to assemble the user documentation. Anytime they are updated, a new Read the Docs build is generated and published to [docs.fieldbook.phenoapps.org](https://docs.fieldbook.phenoapps.org/)
