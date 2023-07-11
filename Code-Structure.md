@@ -11,7 +11,7 @@ The workflows in this directory are used to automate the building and releasing 
 ## Database Schema
 
 ![Field-BookSchema](https://github.com/PhenoApps/Field-Book/assets/11297346/4b2e5172-8013-4fd6-83e7-bd68817025fe)
-![Interactive version on dbdiagram.io](https://dbdiagram.io/d/64777da8722eb7749428f322)
+[Interactive version on dbdiagram.io](https://dbdiagram.io/d/64777da8722eb7749428f322)
 
 ## Documentation
 
