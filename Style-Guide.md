@@ -1,12 +1,13 @@
 ## Indentation
-Use spaces instead of tabs.
-Blocks are 2 spaces.
+1. Use spaces instead of tabs.
+2. Blocks are 2 spaces.
 
 ## Field Naming Conventions
-Please do not use "Hungarian" notation (instance variable names preceded by an 'm', static variable names preceded by an 's' and so on).
-Start variable names with a lowercase letter, and use camelCase rather than under_scores.
-Constants (public/private static final) are ALL_CAPS_WITH_UNDERSCORES.
-Line Length
+1. Please do not use "Hungarian" notation (instance variable names preceded by an 'm', static variable names preceded by an 's' and so on).
+2. Start variable names with a lowercase letter, and use camelCase rather than under_scores.
+3. Constants (public/private static final) are ALL_CAPS_WITH_UNDERSCORES.
+
+## Line Length
 To the greatest extent possible, please wrap lines at 100 characters.
 
 ## Write Short Methods
