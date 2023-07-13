@@ -14,7 +14,7 @@ When possible, keep methods as small and focused as possible. The public methods
 
 ## Comments
 Each class should include a class-level Javadoc comment above the class declaration, describing what the overall purpose of the class is. This should be the only comment included in the code. If you find yourself writing a method, and are tempted to include comments on what parts of a method are doing, such as:
-```
+```java
 public void process() {
   // Do the first thing
   int something;
@@ -30,7 +30,7 @@ public void process() {
 }
 ```
 ...treat this as a sign that your method is not correctly factored. Break each comment block up into its own method, and name each method exactly what you would have written as a comment:
-```
+```java
 public void process() {
   int result = doTheFirstThing();
   result     = doTheSecondThing(result);
@@ -53,7 +53,7 @@ The only exceptions for comments of smaller granularity than class-level should 
 
 ## Fully Qualify Imports
 When you want to use class Bar from package foo, there are two possible ways to import it:
-```
+```java
 import foo.*;
 import foo.Bar;
 ```
