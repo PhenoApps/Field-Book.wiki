@@ -1,3 +1,7 @@
+## Overview
+
+Field Book follows a trunk-based development approach.
+
 ## Forking
 
 ## Pull Requests
