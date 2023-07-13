@@ -1,10 +1,11 @@
 This is a location for developer documentation. For information about how to use Field Book, please see the [user documentation](https://docs.fieldbook.phenoapps.org/en/latest/).
 
-* [Getting Started](https://github.com/PhenoApps/Field-Book/wiki/Getting-Started)
-* [Codebase Structure](https://github.com/PhenoApps/Field-Book/wiki/Code-Structure)
-* [Contributing](https://github.com/PhenoApps/Field-Book/wiki/Contribution-Guidelines)
+## Field-Book Development
+* [Basics](https://github.com/PhenoApps/Field-Book/wiki/Basics)
+* [Codebase Structure](https://github.com/PhenoApps/Field-Book/wiki/Codebase-Structure)
+* [Contributing](https://github.com/PhenoApps/Field-Book/wiki/Contributing)
 * [Style Guide](https://github.com/PhenoApps/Field-Book/wiki/Style-Guide)
-* [Testing](https://github.com/PhenoApps/Field-Book/wiki/Testing-and-Debugging)
+* [Testing](https://github.com/PhenoApps/Field-Book/wiki/Testing)
 
 The following publication can be used to cite Field Book:
 
