@@ -1,2 +1,2 @@
 ![Field-Book Icon](https://github.com/PhenoApps/Field-Book/blob/main/docs/source/img/icon.png)
-[# Wiki Home](https://github.com/PhenoApps/Field-Book/wiki)
+# Field-Book Wiki - [Home](https://github.com/PhenoApps/Field-Book/wiki)
