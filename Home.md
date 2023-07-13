@@ -1,6 +1,6 @@
 This is a location for developer documentation. For information about how to use Field Book, please see the [user documentation](https://docs.fieldbook.phenoapps.org/en/latest/).
 
-## Field-Book Development
+## Development Topics
 * [Basics](https://github.com/PhenoApps/Field-Book/wiki/Basics)
 * [Codebase Structure](https://github.com/PhenoApps/Field-Book/wiki/Codebase-Structure)
 * [Contributing](https://github.com/PhenoApps/Field-Book/wiki/Contributing)
