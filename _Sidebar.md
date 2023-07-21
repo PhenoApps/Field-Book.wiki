@@ -1,4 +1,6 @@
-## <img src="https://github.com/PhenoApps/Field-Book/blob/main/docs/source/img/icon.png" width="25" /> Developer Documentation
+<img src="https://github.com/PhenoApps/Field-Book/blob/main/docs/source/img/icon.png" width="100" /> 
+
+## Developer Documentation
 
 * ### [**Home**](https://github.com/PhenoApps/Field-Book/wiki)
 * ### [**Structure**](https://github.com/PhenoApps/Field-Book/wiki/Code-Structure)
