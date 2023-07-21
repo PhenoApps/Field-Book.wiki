@@ -7,6 +7,6 @@
 * ### [**Home**](https://github.com/PhenoApps/Field-Book/wiki)
 * ### [**Getting Started**](https://github.com/PhenoApps/Field-Book/wiki/Getting-Started)
 * ### [**Contributing**](https://github.com/PhenoApps/Field-Book/wiki/Contributing)
-* ### [**Issues**](https://github.com/PhenoApps/Field-Book/wiki/Issue-Tracking)
+* ### [**Issues**](https://github.com/PhenoApps/Field-Book/wiki/Issues)
 * ### [**Style Guide**](https://github.com/PhenoApps/Field-Book/wiki/Style-Guide)
 * ### [**FAQ**](https://github.com/PhenoApps/Field-Book/wiki/Troubleshooting-and-FAQ)
