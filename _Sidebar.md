@@ -1,2 +1,6 @@
-![Field-Book Icon](https://github.com/PhenoApps/Field-Book/blob/main/docs/source/img/icon.png)
-# Developer Documentation
+* ### [**Home**](https://github.com/PhenoApps/Field-Book/wiki)
+* ### [**Structure**](https://github.com/PhenoApps/Field-Book/wiki/Code-Structure)
+* ### [**Contributing**](https://github.com/PhenoApps/Field-Book/wiki/Contribution-Guidelines)
+* ### [**Getting Started**](https://github.com/PhenoApps/Field-Book/wiki/Getting-Started)
+* ### [**Style Guide**](https://github.com/PhenoApps/Field-Book/wiki/Style-Guide)
+* ### [**Testing**](https://github.com/PhenoApps/Field-Book/wiki/Testing-and-Debugging)
