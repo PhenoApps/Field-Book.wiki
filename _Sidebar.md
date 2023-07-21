@@ -5,7 +5,6 @@
 ## Developer Documentation
 
 * ### [**Home**](https://github.com/PhenoApps/Field-Book/wiki)
-* ### [**Structure**](https://github.com/PhenoApps/Field-Book/wiki/Code-Structure)
 * ### [**Getting Started**](https://github.com/PhenoApps/Field-Book/wiki/Getting-Started)
 * ### [**Contributing**](https://github.com/PhenoApps/Field-Book/wiki/Contributing)
 * ### [**Issues**](https://github.com/PhenoApps/Field-Book/wiki/Issue-Tracking)
