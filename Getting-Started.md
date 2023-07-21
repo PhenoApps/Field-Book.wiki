@@ -2,11 +2,11 @@
 
 ### Option 1: Android Studio
 
-* Install Android Studio: [https://developer.android.com/studio/install](https://developer.android.com/studio/install) 
-* Start Android Studio, then use the toolbar to select `File` -> `New` -> `Project from Version Control`
-* Enter `https://github.com/PhenoApps/Field-Book.git`
-* Android Studio will clone Field-Book into its `AndroidStudioProjects` directory, and then prompt to open it in the existing window or in a new window.
-* Once opened, Field-Book can be explored using the navigation bar, edited in the editor window, and built via the build menu in the toolbar. 
+1. Install Android Studio: [https://developer.android.com/studio/install](https://developer.android.com/studio/install)
+1. Start Android Studio, then use the toolbar to select `File` -> `New` -> `Project from Version Control`
+1. Enter `https://github.com/PhenoApps/Field-Book.git`
+1. Android Studio will clone Field-Book into its `AndroidStudioProjects` directory, and then prompt to open it in the existing window or in a new window.
+1. Once opened, Field-Book can be explored using the navigation bar, edited in the editor window, and built via the build menu in the toolbar. 
 
 ### Option 2: Command Line
 
@@ -27,9 +27,11 @@ Explore and edit the project using your preferred editor. Build the project usin
 
 ### App
 
+#todo
+
 ### Documentation
 
-The reStructuredText (.rst) files and images in this directory on the `docs` branch are used to assemble the user documentation. Anytime they are updated, a new Read the Docs build is generated and published to [docs.fieldbook.phenoapps.org](https://docs.fieldbook.phenoapps.org/)
+The reStructuredText (.rst) files and images in this directory on the `docs` directory are used to assemble the user documentation. Anytime they are updated, a new Read the Docs build is generated and published to [docs.fieldbook.phenoapps.org](https://docs.fieldbook.phenoapps.org/)
 
 ### Database
 
