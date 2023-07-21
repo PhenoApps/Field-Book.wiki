@@ -1,4 +1,4 @@
-This is a location for developer documentation. For information about how to use Field Book, please see the [user documentation](https://docs.fieldbook.phenoapps.org/en/latest/).
+The Field Book Wiki contains guidelines for Field Book development. For information about how to use Field Book, please see the [user documentation](https://docs.fieldbook.phenoapps.org/en/latest/).
 
 ## Purpose
 
