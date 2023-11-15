@@ -157,3 +157,50 @@ BrAPI Observations are Observations in Field Book.
 ```
 
 ## Image
+
+## Configuration
+
+BrAPI settings are stored as shared preferences in Field-Book. The settings can modified individually, or set/shared all at once via a QR code.
+
+Sharing settings via QR code relies on the **BrAPIConfig Object**, which has the following members:
+
+```
+    private String url;
+    private String name;
+    @SerializedName("v")
+    private String version;
+    @SerializedName("ps")
+    private String pageSize;
+    @SerializedName("cs")
+    private String chunkSize;
+    @SerializedName("st")
+    private String serverTimeoutMilli;
+    @SerializedName("flow")
+    private String authFlow;
+    @SerializedName("oidc")
+    private String oidcUrl;
+    @SerializedName("cat")
+    private String catDisplay;
+```
+The object properties are deserialized from the following json structure
+
+```
+{
+  "url": "https://test-server.brapi.org",
+  "name": "BrAPI Test Server",
+  "v": "V2",
+  "ps": "50",
+  "cs": "500",
+  "st": "120",
+  "flow": "OAuth2 Implicit Grant",
+  "oidc": "https://test-server.brapi.org/.well-known/openid-configuration",
+  "cat": "value"
+}
+```
+
+which itself is decoded from a QR code.
+
+![BrAPIQR](https://github.com/PhenoApps/Field-Book/assets/11297346/571c4152-f4d7-41f2-94af-1a494547d2dc)
+
+BrAPI servers can supply their users with a QR code that follows this format to enable auto-configuration of a server-client connection with Field-Book.
+
