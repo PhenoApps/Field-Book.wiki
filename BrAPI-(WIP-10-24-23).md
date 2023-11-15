@@ -200,7 +200,9 @@ The object properties are deserialized from the following json structure
 
 which itself is decoded from a QR code.
 
-<img src="https://github.com/PhenoApps/Field-Book/assets/11297346/571c4152-f4d7-41f2-94af-1a494547d2dc" width=50% height=50%>
+<p align="center">
+  <img src="https://github.com/PhenoApps/Field-Book/assets/11297346/571c4152-f4d7-41f2-94af-1a494547d2dc" width=25% height=25%>
+</p>
 
 BrAPI servers can supply their users with a QR code that follows this format to enable auto-configuration of a server-client connection with Field-Book.
 
