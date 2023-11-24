@@ -156,7 +156,37 @@ BrAPI Observations are Observations in Field Book.
         var rep: String = if (map.containsKey("rep")) map["rep"]?.toString() ?: "1" else "1"
 ```
 
-## Image
+## Images
+
+Images captured within Field Book have the following information written to the `TAG_USER_COMMENT` EXIF attribute:
+
+```
+{
+    "study": {
+        "study_name": "field_sample",
+        "study_alias": "field_sample",
+        "study_unique_id_name": "plot_id",
+        "study_primary_id_name": "row",
+        "study_secondary_id_name": "plot",
+        "date_import": "2017-06-15 05:32:44-0700",
+        "count": 200
+    },
+    "observation_unit": {
+        "observation_unit_db_id": "13RPN00002",
+        "primary_id": "1",
+        "secondary_id": "2"
+    },
+    "observation_variable": {
+        "observation_variable_name": "Maize Height",
+        "observation_variable_field_book_format": "photo",
+        "default_value": "",
+        "external_db_id": "variable1",
+        "trait_data_source": "test-server.brapi.org",
+        "observation_variable_details": "Test"
+    }
+}
+```
+
 
 ## Configuration
 
