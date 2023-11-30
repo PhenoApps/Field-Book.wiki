@@ -183,7 +183,9 @@ Images captured within Field Book have the following information written to the 
         "external_db_id": "variable1",
         "trait_data_source": "test-server.brapi.org",
         "observation_variable_details": "Test"
-    }
+    },
+    "collector": "Trevor",
+    "timestamp": "2023-11-30-01-18-07"
 }
 ```
 
