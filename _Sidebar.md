@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="75" src="https://github.com/PhenoApps/Field-Book/blob/main/docs/source/img/icon.png">
+  <img width="75" src="https://github.com/PhenoApps/Field-Book/blob/main/docs/_static/icons/icon.png">
 </p>
 
 ## Developer Documentation
