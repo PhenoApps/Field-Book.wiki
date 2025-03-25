@@ -27,7 +27,7 @@ Explore and edit the project using your preferred editor. Build the project usin
 
 ### Documentation
 
-The reStructuredText (.rst) files and images in this directory on the `docs` directory are used to assemble the user documentation. Anytime they are updated, a new Read the Docs build is generated and published to [docs.fieldbook.phenoapps.org](https://docs.fieldbook.phenoapps.org/)
+The reStructuredText (.rst) files and images in this directory on the `docs` directory are used to assemble the user documentation. Anytime they are updated, a new Read the Docs build is generated and published to [fieldbook.phenoapps.org](https://fieldbook.phenoapps.org/)
 
 ### Database
 
