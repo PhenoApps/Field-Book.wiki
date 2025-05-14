@@ -2,9 +2,9 @@ We use [Docsify](https://docsify.js.org/#/) and git pages to generate the [user 
 
 For consistency screenshots should be framed and taken using a Pixel 8a as the virtual device.
 
-<div style="display: flex; justify-content: center;">
-  <img src="https://github.com/user-attachments/assets/8bcc5c0c-28e2-4cae-a5e8-5471db96f1fb" alt="collect_framed" style="width: 50%;">
-</div>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/8bcc5c0c-28e2-4cae-a5e8-5471db96f1fb" alt="collect_framed" width="50%">
+</p>
 
 If screenshots need to be manipulated use ImageMagick's command line tool `convert` for consistency and simplicity. For example to join multiple screenshots into one image first add transparent borders
 ```
@@ -22,8 +22,8 @@ If another type of image or just a partial screenshot is needed then crop and ap
 
 ```convert cropped_screenshot.png -bordercolor black -border 2 bordered_cropped_screenshot.png```
 
-<div style="display: flex; justify-content: center;">
-  <img src="https://github.com/user-attachments/assets/e2d2bfcc-a26b-445f-9068-b03aa9283cb3" alt="collect_framed" style="width: 50%;">
-</div>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/e2d2bfcc-a26b-445f-9068-b03aa9283cb3" alt="fields_list_item" width="50%">
+</p
 
 Review how any changes to these files are rendered by using editor plugins like VSCode's [docsify-Preview](https://marketplace.visualstudio.com/items?itemName=dzylikecode.docsify-preview) or on the command line by running `docsify serve docs` within the Field-Book directory, then navigating to http://localhost:3000 in a browser.
