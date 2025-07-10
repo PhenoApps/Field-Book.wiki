@@ -1,6 +1,6 @@
 We use [Docsify](https://docsify.js.org/#/) and git pages to generate the [user documentation](https://fieldbook.phenoapps.org/#/) from markdown (`.md`) files in in the `/docs` directory. These markdown files should be updated as part of a pull request if the code changes in the request result in changes to app appearance and behavior. This is acomplished by editing existing markdown files, or adding new ones and including them in the `sidebar.md` file. Images, gifs, and icons referenced within the markdown files should be stored in the `_static` subdirectory.
 
-For consistency screenshots should be framed and taken using a Pixel 8a as the virtual device.
+For consistency screenshots should be framed and taken using a Pixel 8 Android virtual image available in Android Studio.
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/8bcc5c0c-28e2-4cae-a5e8-5471db96f1fb" alt="collect_framed" width="50%">
